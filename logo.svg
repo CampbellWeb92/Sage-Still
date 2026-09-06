@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150" role="img" aria-labelledby="t d">
+<title id="t">Sage &amp; Still Massage Studio</title>
+<desc id="d">Elegant gold leaf emblem with Sage &amp; Still wordmark.</desc>
+<g fill="none" stroke="#d9bd78" stroke-width="3">
+  <circle cx="74" cy="75" r="52"/>
+  <path d="M74 109V50"/>
+  <path d="M74 67c-18-18-34-13-39-9 4 22 19 31 39 28"/>
+  <path d="M74 75c19-20 36-15 42-9-4 22-21 32-42 29"/>
+  <path d="M74 51c-10-16-4-27 0-31 13 10 15 20 0 31"/>
+</g>
+<g fill="#f5ecda">
+  <text x="148" y="69" font-family="Georgia, 'Times New Roman', serif" font-size="48" letter-spacing="1.5">SAGE &amp; STILL</text>
+  <text x="151" y="101" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="6.2" fill="#d9bd78">MASSAGE STUDIO</text>
+</g>
+</svg>

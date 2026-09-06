@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b2d22">
+  <meta name="description" content="Sage & Still Massage Studio — a polished sample booking website for a private wellness practice.">
+  <title>Sage & Still Massage Studio | Private Wellness Appointments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Sage & Still home">
+        <img src="logo.svg" alt="Sage & Still Massage Studio logo">
+      </a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#rates">Treatments</a>
+        <a href="#before">Before You Book</a>
+        <a href="#hours">Hours</a>
+        <a href="#location">Location</a>
+        <a href="#payment">Payment</a>
+        <a href="#faq">FAQ</a>
+        <a href="#gallery">Gallery</a>
+        <a class="nav-cta" href="#booking">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow light">Rosebank · Johannesburg</p>
+        <h1>Sage &amp; Still<br>Massage Studio</h1>
+        <p class="hero-tagline">Quiet Care • Professional Treatments • Private Appointments</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#rates">View Treatments</a>
+          <a class="btn btn-outline-light" href="#booking">Book an Appointment</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section philosophy" id="about">
+      <div class="container narrow center">
+        <p class="eyebrow">Our Philosophy</p>
+        <h2>Slow down, reset &amp; feel restored</h2>
+        <p class="lead">
+          Sage &amp; Still is a private, appointment-only wellness studio created for calm, comfort and thoughtful care.
+          Every session is tailored to help you step away from everyday pressure and leave feeling lighter, looser and refreshed.
+        </p>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="rates">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow light">Treatments &amp; Rates</p>
+          <h2>Choose your appointment</h2>
+          <p>Select the treatment and appointment length that suits you.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <img src="https://massagebyash.co.za/table.webp" alt="Prepared massage treatment table">
+            <div class="service-body">
+              <h3>Relaxation Massage</h3>
+              <p>Gentle, flowing massage designed to release everyday tension and encourage deep relaxation.</p>
+              <div class="price-row">
+                <button class="price-option select-service" data-service="Relaxation Massage — 30 minutes" data-price="450" data-duration="30">
+                  <span>30 Mins</span><strong>R450</strong><em>Book →</em>
+                </button>
+                <button class="price-option select-service" data-service="Relaxation Massage — 60 minutes" data-price="700" data-duration="60">
+                  <span>1 Hour</span><strong>R700</strong><em>Book →</em>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card featured">
+            <span class="popular">Popular</span>
+            <img src="https://massagebyash.co.za/msg.webp" alt="Professional massage treatment">
+            <div class="service-body">
+              <h3>Deep Tissue Massage</h3>
+              <p>Focused pressure for tight muscles, stubborn knots and areas that need a little more attention.</p>
+              <div class="price-row">
+                <button class="price-option select-service" data-service="Deep Tissue Massage — 30 minutes" data-price="500" data-duration="30">
+                  <span>30 Mins</span><strong>R500</strong><em>Book →</em>
+                </button>
+                <button class="price-option select-service" data-service="Deep Tissue Massage — 60 minutes" data-price="800" data-duration="60">
+                  <span>1 Hour</span><strong>R800</strong><em>Book →</em>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img src="https://massagebyash.co.za/green.webp" alt="Aromatherapy oils and candles">
+            <div class="service-body">
+              <h3>Aromatherapy Massage</h3>
+              <p>A calming full-body treatment paired with a gentle essential-oil blend selected for relaxation.</p>
+              <div class="price-row single">
+                <button class="price-option select-service" data-service="Aromatherapy Massage — 60 minutes" data-price="850" data-duration="60">
+                  <span>1 Hour</span><strong>R850</strong><em>Book →</em>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img src="https://massagebyash.co.za/bed.webp" alt="Calm private wellness room">
+            <div class="service-body">
+              <h3>Head &amp; Foot Ritual</h3>
+              <p>A soothing optional add-on with extra attention to the scalp, temples and feet.</p>
+              <div class="addon-feature">
+                <span>Add-on price</span><strong>+R120</strong>
+                <button class="text-link add-addon" data-addon="Head & Foot Ritual" data-price="120">Add →</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="before">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow">Before You Book</p>
+          <h2>Everything you need to know</h2>
+          <p>A clear summary of privacy, communication, comfort and appointment expectations.</p>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card"><span>01</span><h3>Private &amp; Appointment Only</h3><p>All visits are arranged in advance. The exact studio address is shared after your booking is confirmed.</p></article>
+          <article class="info-card"><span>02</span><h3>Secure Parking</h3><p>Convenient secure parking is available for clients with confirmed appointments.</p></article>
+          <article class="info-card"><span>03</span><h3>WhatsApp Communication</h3><p>Booking updates and appointment confirmation can be handled quickly through WhatsApp.</p></article>
+          <article class="info-card"><span>04</span><h3>Health &amp; Hygiene</h3><p>Please reschedule if you are unwell. Fresh linen and a clean treatment space are prepared for every client.</p></article>
+          <article class="info-card"><span>05</span><h3>Professional Boundaries</h3><p>Appointments are wellness-focused and respectful. Clear communication helps keep every visit comfortable.</p></article>
+          <article class="info-card"><span>06</span><h3>Clear Booking Details</h3><p>Rates, deposit requirements, selected treatment and appointment time are confirmed before your visit.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="split-section" id="hours">
+      <div class="split-image"></div>
+      <div class="split-content">
+        <p class="eyebrow light">Availability</p>
+        <h2>Business Hours</h2>
+        <p class="status-line"><span class="status-dot"></span><span id="open-status">Checking Johannesburg time…</span></p>
+        <div class="hours-list">
+          <div><span>Tuesday – Friday</span><strong>09:00 – 17:00</strong></div>
+          <div><span>Saturday</span><strong>09:00 – 15:00</strong></div>
+          <div><span>Public Holidays</span><strong>09:00 – 15:00</strong></div>
+          <div><span>Sunday &amp; Monday</span><strong>Closed</strong></div>
+        </div>
+        <p class="small-note">Strictly by appointment.</p>
+      </div>
+    </section>
+
+    <section class="section details-section">
+      <div class="container details-grid">
+        <article id="location">
+          <p class="eyebrow">Rosebank</p>
+          <h2>Location</h2>
+          <p>Private massage appointments in Rosebank, Johannesburg, in a convenient central location.</p>
+          <p>Secure parking is available for scheduled clients.</p>
+          <p>The exact address is shared after a booking has been confirmed.</p>
+        </article>
+
+        <article id="payment">
+          <p class="eyebrow">Payment Methods</p>
+          <h2>Payment Details</h2>
+          <ul class="clean-list">
+            <li>Cash, instant EFT or PayShap accepted.</li>
+            <li>Payment is required before the treatment begins.</li>
+            <li>A R200 deposit is required for new clients to secure an appointment.</li>
+            <li>The deposit is deducted from the appointment total.</li>
+            <li>Bookings may be moved once with reasonable notice, subject to availability.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="booking">
+      <div class="container booking-wrap">
+        <div class="section-heading center">
+          <p class="eyebrow">Book an Appointment</p>
+          <h2>Choose Your Appointment</h2>
+          <p>Complete the four simple steps below to create a sample booking request.</p>
+        </div>
+
+        <div class="booking-card">
+          <div class="stepper" aria-label="Booking progress">
+            <button class="step active" data-go="1"><span>1</span><small>Details</small></button>
+            <button class="step" data-go="2"><span>2</span><small>Service</small></button>
+            <button class="step" data-go="3"><span>3</span><small>Appointment</small></button>
+            <button class="step" data-go="4"><span>4</span><small>Confirm</small></button>
+          </div>
+
+          <form id="booking-form" novalidate>
+            <section class="form-step active" data-step="1">
+              <p class="step-label">Step 1 of 4</p>
+              <h3>About you</h3>
+              <p>Enter your contact details so the studio knows who the appointment request is from.</p>
+
+              <label> Your name *
+                <input id="client-name" type="text" placeholder="e.g. Jordan" required>
+                <small>Please use the name you would like your booking recognised by.</small>
+              </label>
+
+              <label> WhatsApp number *
+                <input id="client-phone" type="tel" placeholder="e.g. 079 123 4567" required>
+                <small>Used only for this sample appointment request.</small>
+              </label>
+
+              <fieldset>
+                <legend>Have you booked here before? *</legend>
+                <div class="choice-row">
+                  <label class="choice"><input type="radio" name="clientType" value="New client" checked><span>New client</span></label>
+                  <label class="choice"><input type="radio" name="clientType" value="Returning client"><span>Returning client</span></label>
+                </div>
+                <small>New clients require a R200 deposit. Returning clients do not require a deposit in this demo.</small>
+              </fieldset>
+
+              <div class="form-actions end">
+                <button type="button" class="btn btn-green next" data-next="2">Continue to Services</button>
+              </div>
+            </section>
+
+            <section class="form-step" data-step="2">
+              <p class="step-label">Step 2 of 4</p>
+              <h3>Choose your service</h3>
+              <p>Select the treatment and appointment length that suits you.</p>
+
+              <div id="service-options" class="service-options">
+                <button type="button" data-service="Relaxation Massage — 30 minutes" data-price="450" data-duration="30"><span>Relaxation Massage <small>30 minutes</small></span><strong>R450</strong></button>
+                <button type="button" data-service="Relaxation Massage — 60 minutes" data-price="700" data-duration="60"><span>Relaxation Massage <small>60 minutes</small></span><strong>R700</strong></button>
+                <button type="button" data-service="Deep Tissue Massage — 30 minutes" data-price="500" data-duration="30"><span>Deep Tissue Massage <small>30 minutes</small></span><strong>R500</strong></button>
+                <button type="button" data-service="Deep Tissue Massage — 60 minutes" data-price="800" data-duration="60"><span>Deep Tissue Massage <small>60 minutes</small></span><strong>R800</strong></button>
+                <button type="button" data-service="Aromatherapy Massage — 60 minutes" data-price="850" data-duration="60"><span>Aromatherapy Massage <small>60 minutes</small></span><strong>R850</strong></button>
+              </div>
+
+              <p class="field-title">Optional add-ons</p>
+              <label class="addon-check">
+                <input id="addon-headfoot" type="checkbox" value="Head & Foot Ritual" data-price="120">
+                <span><strong>Head &amp; Foot Ritual</strong><small>+R120</small></span>
+              </label>
+
+              <div class="form-actions">
+                <button type="button" class="btn btn-soft prev" data-prev="1">Back</button>
+                <button type="button" class="btn btn-green next" data-next="3">Choose Date &amp; Time</button>
+              </div>
+            </section>
+
+            <section class="form-step" data-step="3">
+              <p class="step-label">Step 3 of 4</p>
+              <h3>Choose your appointment</h3>
+              <p>Only start times that allow your treatment to finish before closing are shown.</p>
+
+              <div class="next-available">
+                <div>
+                  <small>Next available</small>
+                  <strong id="next-available-text">Checking availability…</strong>
+                </div>
+                <button type="button" id="choose-next" class="btn btn-gold small">Choose This Time</button>
+              </div>
+
+              <div class="calendar-card">
+                <div class="calendar-head">
+                  <button type="button" id="prev-month" aria-label="Previous month">‹</button>
+                  <strong id="calendar-title"></strong>
+                  <button type="button" id="next-month" aria-label="Next month">›</button>
+                </div>
+                <div class="calendar-weekdays">
+                  <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+                </div>
+                <div id="calendar-grid" class="calendar-grid"></div>
+                <div class="calendar-legend"><span><i class="available"></i>Available</span><span><i class="limited"></i>Limited</span><span><i class="unavailable"></i>Unavailable</span></div>
+              </div>
+
+              <div class="selected-date"><span>Appointment date *</span><strong id="selected-date-text">Choose a highlighted date.</strong></div>
+
+              <div class="time-wrap">
+                <p class="field-title">Appointment time *</p>
+                <div id="time-slots" class="time-slots"><p class="muted">Choose an available date first.</p></div>
+              </div>
+
+              <div class="form-actions">
+                <button type="button" class="btn btn-soft prev" data-prev="2">Back</button>
+                <button type="button" class="btn btn-green next" data-next="4">Review Booking</button>
+              </div>
+            </section>
+
+            <section class="form-step" data-step="4">
+              <p class="step-label">Step 4 of 4</p>
+              <h3>Review your booking</h3>
+              <p>Check the details below, then create your sample appointment request.</p>
+
+              <div class="review-card">
+                <div class="review-top">
+                  <span>Selected appointment</span>
+                  <strong id="review-datetime">Choose a date and time</strong>
+                </div>
+                <dl>
+                  <div><dt>Service</dt><dd id="review-service">—</dd></div>
+                  <div><dt>Add-ons</dt><dd id="review-addons">R0</dd></div>
+                  <div><dt>Total</dt><dd id="review-total">—</dd></div>
+                  <div><dt>Deposit</dt><dd id="review-deposit">—</dd></div>
+                  <div><dt>Balance</dt><dd id="review-balance">—</dd></div>
+                </dl>
+              </div>
+
+              <label>Anything we should know? <span class="optional">(optional)</span>
+                <textarea id="booking-notes" rows="4" placeholder="Any comfort preferences, focus areas or useful notes..."></textarea>
+              </label>
+
+              <label class="terms">
+                <input id="terms" type="checkbox">
+                <span>I have read and agree to the sample booking terms, including the deposit and cancellation policy.</span>
+              </label>
+
+              <div class="demo-note">This portfolio demo does not send or store personal information. The final button only creates a preview of the booking message.</div>
+
+              <div class="form-actions">
+                <button type="button" class="btn btn-soft prev" data-prev="3">Back</button>
+                <button type="submit" class="btn btn-green">Request Appointment</button>
+              </div>
+            </section>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <div class="section-heading center">
+          <p class="eyebrow">Frequently Asked Questions</p>
+          <h2>Helpful booking answers</h2>
+          <p>Quick answers to the most common questions before requesting an appointment.</p>
+        </div>
+
+        <div class="faq-list">
+          <details><summary>How do I confirm an appointment?</summary><p>Complete the booking form and send your request. Your appointment is confirmed after the studio accepts the requested time and any required deposit has been received.</p></details>
+          <details><summary>Is a deposit required?</summary><p>In this sample, a R200 deposit is shown for new clients. The deposit is deducted from the appointment total.</p></details>
+          <details><summary>Where is the studio?</summary><p>The sample business is shown as being in Rosebank, Johannesburg. The exact address would normally be shared after confirmation.</p></details>
+          <details><summary>Is parking available?</summary><p>Yes. The demo wording includes secure parking for clients with confirmed appointments.</p></details>
+          <details><summary>What happens if I arrive late?</summary><p>Late arrival may shorten the treatment so the next appointment is not delayed. Clients should send a message as soon as possible if they are running late.</p></details>
+          <details><summary>Can I reschedule?</summary><p>Bookings can be moved by prior arrangement, subject to availability and the business's cancellation policy.</p></details>
+          <details><summary>What payment methods are accepted?</summary><p>Cash, instant EFT and PayShap are listed in this sample. These can easily be replaced with the methods used by a real business.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow">Gallery</p>
+          <h2>A calm private setting</h2>
+        </div>
+        <div class="gallery-shell">
+          <button class="gallery-arrow" id="gallery-prev" aria-label="Previous image">‹</button>
+          <div class="gallery-track" id="gallery-track">
+            <figure class="gallery-item active"><img src="https://massagebyash.co.za/hero-desktop.webp" alt="Elegant massage room"><figcaption>Quiet treatment space</figcaption></figure>
+            <figure class="gallery-item"><img src="https://massagebyash.co.za/table.webp" alt="Prepared massage table"><figcaption>Prepared for every appointment</figcaption></figure>
+            <figure class="gallery-item"><img src="https://massagebyash.co.za/msg.webp" alt="Massage treatment"><figcaption>Professional wellness treatments</figcaption></figure>
+            <figure class="gallery-item"><img src="https://massagebyash.co.za/green.webp" alt="Aromatherapy details"><figcaption>Calm finishing touches</figcaption></figure>
+            <figure class="gallery-item"><img src="https://massagebyash.co.za/bed.webp" alt="Private wellness room"><figcaption>Comfortable private setting</figcaption></figure>
+          </div>
+          <button class="gallery-arrow" id="gallery-next" aria-label="Next image">›</button>
+        </div>
+        <p class="gallery-count"><span id="gallery-current">1</span> / <span id="gallery-total">5</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#top"><img src="logo.svg" alt=""></a>
+      <p>Sample website created for portfolio and booking-flow demonstration purposes.</p>
+      <div class="footer-links"><a href="#booking">Booking Terms</a><span>·</span><a href="#booking">Privacy</a><span>·</span><a href="#top">Back to top ↑</a></div>
+      <small>©2026 Sage &amp; Still Massage Studio — Demo Website</small>
+    </div>
+  </footer>
+
+  <dialog id="booking-dialog">
+    <button class="dialog-close" id="dialog-close" aria-label="Close">×</button>
+    <p class="eyebrow">Sample Request Ready</p>
+    <h2>Booking message preview</h2>
+    <pre id="message-preview"></pre>
+    <button id="copy-message" class="btn btn-green">Copy Message</button>
+    <p class="dialog-note">Replace the demo action with a real WhatsApp number, Supabase booking function or other booking system when using this template for a client.</p>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
