@@ -47,7 +47,8 @@ $$(".next").forEach(b => b.addEventListener("click", () => {
 $$(".prev").forEach(b => b.addEventListener("click", () => setStep(Number(b.dataset.prev))));
 $$(".step").forEach(b => b.addEventListener("click", () => {
   const target = Number(b.dataset.go);
-  if(target <= state.step || validateStep(state.step)) setStep(target);
+  for(let i=1;i<target;i++){ if(!validateStep(i)){setStep(i); return;} }
+  setStep(target);
 }));
 
 function chooseService(btn){
@@ -63,13 +64,13 @@ $$(".select-service").forEach(btn => btn.addEventListener("click", () => {
   const target = $(`#service-options button[data-service="${CSS.escape(btn.dataset.service)}"]`);
   if(target) chooseService(target);
   document.querySelector("#booking").scrollIntoView({behavior:"smooth"});
-  setTimeout(() => setStep(2), 250);
+  setStep($("#client-name").value.trim() && $("#client-phone").value.trim() ? 2 : 1);
 }));
 
 $(".add-addon")?.addEventListener("click", () => {
   $("#addon-headfoot").checked = true;
   document.querySelector("#booking").scrollIntoView({behavior:"smooth"});
-  setTimeout(() => setStep(2), 250);
+  setStep($("#client-name").value.trim() && $("#client-phone").value.trim() ? 2 : 1);
 });
 
 $("#addon-headfoot").addEventListener("change", syncAddons);
@@ -172,8 +173,8 @@ $("#choose-next").addEventListener("click",()=>{
   $("#selected-date-text").textContent = new Intl.DateTimeFormat("en-ZA",{weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(nxt.date);
   renderCalendar(); renderTimes();
 });
-$("#prev-month").addEventListener("click",()=>{state.calendarDate.setMonth(state.calendarDate.getMonth()-1);state.calendarDate=new Date(state.calendarDate);renderCalendar();});
-$("#next-month").addEventListener("click",()=>{state.calendarDate.setMonth(state.calendarDate.getMonth()+1);state.calendarDate=new Date(state.calendarDate);renderCalendar();});
+$("#prev-month").addEventListener("click",()=>{state.calendarDate.setDate(1);state.calendarDate.setMonth(state.calendarDate.getMonth()-1);state.calendarDate=new Date(state.calendarDate);renderCalendar();});
+$("#next-month").addEventListener("click",()=>{state.calendarDate.setDate(1);state.calendarDate.setMonth(state.calendarDate.getMonth()+1);state.calendarDate=new Date(state.calendarDate);renderCalendar();});
 
 function bookingTotals(){
   syncAddons();
@@ -276,3 +277,30 @@ $("#gallery-next").addEventListener("click",()=>showGallery(galleryIndex+1));
 showGallery(0);
 
 renderCalendar();
+
+// Browse the studio photos independently of the lower gallery.
+let slide = 0;
+$$(".slides button").forEach((button,index) => {
+  button.addEventListener("click", () => {
+    slide = (slide + (index ? 1 : -1) + items.length) % items.length;
+    const source = $("img", items[slide]);
+    const photo = $(".hero-photo img");
+    photo.src = source.src;
+    photo.alt = source.alt;
+    $(".slides span").textContent = [slide+1,items.length].map(n => String(n).padStart(2,"0")).join(" / ");
+  });
+});
+
+// Keep image gestures separate from normal text and form interactions.
+const protectedMedia = "img,.hero-photo,.split-image,.brand,.footer-brand,.gallery-item,.service-card";
+for (const type of ["contextmenu","dragstart"]) {
+  document.addEventListener(type,event => {
+    if (event.target.closest(protectedMedia) && !event.target.closest(".service-body,button")) event.preventDefault();
+  }, true);
+}
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && $("#site-nav").classList.contains("open")) {
+    $(".menu-toggle").click();
+    $(".menu-toggle").focus();
+  }
+});

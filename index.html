@@ -3,19 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b2d22">
+  <meta name="theme-color" content="#233f36">
   <meta name="description" content="Sage & Still Massage Studio — a polished sample booking website for a private wellness practice.">
   <title>Sage & Still Massage Studio | Private Wellness Appointments</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Sage & Still home">
-        <img src="logo.svg" alt="Sage & Still Massage Studio logo">
+        <img draggable="false" src="logo.svg" alt="Sage & Still Massage Studio logo">
       </a>
 
       <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
@@ -39,10 +36,11 @@
 
   <main>
     <section class="hero">
-      <div class="hero-shade"></div>
-      <div class="container hero-content">
+      <div class="hero-photo"><img draggable="false" src="images/hero-desktop.webp" alt="Elegant massage room" fetchpriority="high"><div class="slides"><button aria-label="Previous studio photo">←</button><span aria-live="polite">01 / 05</span><button aria-label="Next studio photo">→</button></div></div>
+      
+      <div class="hero-content">
         <p class="eyebrow light">Rosebank · Johannesburg</p>
-        <h1>Sage &amp; Still<br>Massage Studio</h1>
+        <h1>Sage &amp; Still<br><i>Massage Studio</i></h1>
         <p class="hero-tagline">Quiet Care • Professional Treatments • Private Appointments</p>
         <div class="hero-actions">
           <a class="btn btn-gold" href="#rates">View Treatments</a>
@@ -53,8 +51,8 @@
 
     <section class="section philosophy" id="about">
       <div class="container narrow center">
-        <p class="eyebrow">Our Philosophy</p>
-        <h2>Slow down, reset &amp; feel restored</h2>
+        <div><p class="eyebrow">Our Philosophy</p>
+        <h2>Slow down, reset &amp; feel restored</h2></div>
         <p class="lead">
           Sage &amp; Still is a private, appointment-only wellness studio created for calm, comfort and thoughtful care.
           Every session is tailored to help you step away from everyday pressure and leave feeling lighter, looser and refreshed.
@@ -72,7 +70,7 @@
 
         <div class="service-grid">
           <article class="service-card">
-            <img src="https://massagebyash.co.za/table.webp" alt="Prepared massage treatment table">
+            <img draggable="false" src="images/table.webp" alt="Prepared massage treatment table">
             <div class="service-body">
               <h3>Relaxation Massage</h3>
               <p>Gentle, flowing massage designed to release everyday tension and encourage deep relaxation.</p>
@@ -89,7 +87,7 @@
 
           <article class="service-card featured">
             <span class="popular">Popular</span>
-            <img src="https://massagebyash.co.za/msg.webp" alt="Professional massage treatment">
+            <img draggable="false" src="images/msg.webp" alt="Professional massage treatment">
             <div class="service-body">
               <h3>Deep Tissue Massage</h3>
               <p>Focused pressure for tight muscles, stubborn knots and areas that need a little more attention.</p>
@@ -105,7 +103,7 @@
           </article>
 
           <article class="service-card">
-            <img src="https://massagebyash.co.za/green.webp" alt="Aromatherapy oils and candles">
+            <img draggable="false" src="images/green.webp" alt="Aromatherapy oils and candles">
             <div class="service-body">
               <h3>Aromatherapy Massage</h3>
               <p>A calming full-body treatment paired with a gentle essential-oil blend selected for relaxation.</p>
@@ -118,7 +116,7 @@
           </article>
 
           <article class="service-card">
-            <img src="https://massagebyash.co.za/bed.webp" alt="Calm private wellness room">
+            <img draggable="false" src="images/bed.webp" alt="Calm private wellness room">
             <div class="service-body">
               <h3>Head &amp; Foot Ritual</h3>
               <p>A soothing optional add-on with extra attention to the scalp, temples and feet.</p>
@@ -370,11 +368,11 @@
         <div class="gallery-shell">
           <button class="gallery-arrow" id="gallery-prev" aria-label="Previous image">‹</button>
           <div class="gallery-track" id="gallery-track">
-            <figure class="gallery-item active"><img src="https://massagebyash.co.za/hero-desktop.webp" alt="Elegant massage room"><figcaption>Quiet treatment space</figcaption></figure>
-            <figure class="gallery-item"><img src="https://massagebyash.co.za/table.webp" alt="Prepared massage table"><figcaption>Prepared for every appointment</figcaption></figure>
-            <figure class="gallery-item"><img src="https://massagebyash.co.za/msg.webp" alt="Massage treatment"><figcaption>Professional wellness treatments</figcaption></figure>
-            <figure class="gallery-item"><img src="https://massagebyash.co.za/green.webp" alt="Aromatherapy details"><figcaption>Calm finishing touches</figcaption></figure>
-            <figure class="gallery-item"><img src="https://massagebyash.co.za/bed.webp" alt="Private wellness room"><figcaption>Comfortable private setting</figcaption></figure>
+            <figure class="gallery-item active"><img draggable="false" src="images/hero-desktop.webp" alt="Elegant massage room"><figcaption>Quiet treatment space</figcaption></figure>
+            <figure class="gallery-item"><img draggable="false" src="images/table.webp" alt="Prepared massage table"><figcaption>Prepared for every appointment</figcaption></figure>
+            <figure class="gallery-item"><img draggable="false" src="images/msg.webp" alt="Massage treatment"><figcaption>Professional wellness treatments</figcaption></figure>
+            <figure class="gallery-item"><img draggable="false" src="images/green.webp" alt="Aromatherapy details"><figcaption>Calm finishing touches</figcaption></figure>
+            <figure class="gallery-item"><img draggable="false" src="images/bed.webp" alt="Private wellness room"><figcaption>Comfortable private setting</figcaption></figure>
           </div>
           <button class="gallery-arrow" id="gallery-next" aria-label="Next image">›</button>
         </div>
@@ -385,7 +383,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a class="footer-brand" href="#top"><img src="logo.svg" alt=""></a>
+      <a class="footer-brand" href="#top"><img draggable="false" src="logo.svg" alt=""></a>
       <p>Sample website created for portfolio and booking-flow demonstration purposes.</p>
       <div class="footer-links"><a href="#booking">Booking Terms</a><span>·</span><a href="#booking">Privacy</a><span>·</span><a href="#top">Back to top ↑</a></div>
       <small>©2026 Sage &amp; Still Massage Studio — Demo Website</small>

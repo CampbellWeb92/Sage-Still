@@ -16,9 +16,8 @@ IMPORTANT
 This is a portfolio/demo booking site. The final booking button creates a booking-message preview
 and does not submit personal information anywhere.
 
-The images are loaded from the existing massagebyash.co.za image URLs to preserve the same visual
-direction as the source site. For a standalone client project, download/replace those images with
-the client's own licensed images.
+The five original photos are bundled in images/. Keep that folder alongside index.html.
+Image safeguards deter casual saving. Public web images can still be copied or captured.
 
 TO MAKE IT LIVE FOR A CLIENT
 ----------------------------
